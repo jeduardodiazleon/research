@@ -1,6 +1,7 @@
 # Research · José Eduardo Díaz León
 
 Academic research and publications portfolio, published with GitHub Pages.
+Portada publicada en **https://jeduardodiazleon.github.io/research/**.
 
 Plain HTML, CSS and JavaScript. No build step.
 
